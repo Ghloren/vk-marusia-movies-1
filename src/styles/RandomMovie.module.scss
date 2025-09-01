@@ -1,0 +1,139 @@
+.metaData {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: start;
+  margin-bottom: 16px;
+}
+
+.randomMovie {
+  margin-bottom: 40px;
+
+  background-color: inherit;
+  border-radius: 8px;
+  min-width: 100%;
+}
+
+.metaItem--one {
+  display: flex;
+  gap: 4px;
+  padding: 4px 12px;
+  background-color: #308e21;
+  border-radius: 16px;
+}
+
+.starNumber {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  color: #ffffff;
+}
+
+.metaItem {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.movieCard {
+  display: flex;
+  gap: 10px;
+  @media (max-width: 768px) {
+    flex-direction: column;
+  }
+}
+
+.poster {
+  max-width: 680px;
+  max-height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+
+  @media (max-width: 768px) {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.movieInfo {
+  flex: 1;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 20px;
+}
+
+.error {
+  color: #e74c3c;
+}
+
+.title {
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.plot {
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 60px;
+}
+
+.buttons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: start;
+}
+
+.button {
+  padding: 15px 22px;
+  border-radius: 28px;
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  color: #ffffff;
+  background-color: #393b3c;
+  border: none;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #67a5eb;
+  }
+}
+
+.button_img {
+  margin-top: 4px;
+}
+
+.button_version {
+  padding: 10px 22px;
+  border-radius: 28px;
+  background-color: #393b3c;
+  border: none;
+  cursor: pointer;
+  &:hover {
+    background-color: #67a5eb;
+  }
+}
+
+.button_version {
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+}

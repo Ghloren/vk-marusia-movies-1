@@ -1,0 +1,168 @@
+// styles/GenreMoviesPage.module.scss
+.genreMoviesPage {
+  padding: 40px 0;
+  min-height: 100vh;
+  background-color: inherit;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.header {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.backButton {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 20px 12px;
+  background: #393b3c;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 20px;
+  font-family: "Exo 2", sans-serif;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background: #67a5eb;
+  }
+}
+
+.title {
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  color: #ffffff;
+  margin: 0 0 10px 0;
+}
+
+.subtitle {
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  color: #b3b3b3;
+  margin: 0;
+}
+
+.moviesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+}
+
+.movieCard {
+  background: #2c2c2c;
+  border-radius: 12px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  }
+}
+
+.poster {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.movieInfo {
+  padding: 16px;
+}
+
+.movieTitle {
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.3;
+  color: #ffffff;
+  margin: 0 0 8px 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.movieYear {
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  color: #b3b3b3;
+  margin: 0 0 8px 0;
+}
+
+.rating {
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 14px;
+  color: #FFD700;
+}
+
+.loading, .error, .empty {
+  text-align: center;
+  padding: 100px 20px;
+  font-family: "Exo 2", sans-serif;
+  font-size: 20px;
+  color: #666;
+}
+
+.error {
+  color: #e74c3c;
+}
+
+.empty {
+  color: #b3b3b3;
+}
+
+// Адаптивность
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .title {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  .moviesGrid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 16px;
+  }
+
+  .poster {
+    height: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .moviesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .poster {
+    height: 180px;
+  }
+  
+}

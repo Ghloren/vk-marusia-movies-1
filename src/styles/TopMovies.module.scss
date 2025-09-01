@@ -1,0 +1,62 @@
+.topMovies {
+  margin-bottom: 40px;
+
+  h2 {
+    text-align: left;
+    margin-bottom: 20px;
+    font-family: "Exo 2", sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 48px;
+    color: #ffffff;
+    margin-bottom: 64px;
+  }
+}
+
+.moviesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(224px, 1fr));
+  gap: 40px;
+}
+
+.movieCard {
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s;
+  position: relative;
+  &:hover {
+    transform: translateY(-5px);
+  }
+}
+
+.poster {
+  width: 100%;
+  height: 336px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 8px;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 20px;
+}
+
+.error {
+  color: #e74c3c;
+}
+
+.movieNumber {
+  padding: 15px 24px;
+  background-color: #ffffff;
+  width: 14px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: -20px;
+  left: -20px;
+}

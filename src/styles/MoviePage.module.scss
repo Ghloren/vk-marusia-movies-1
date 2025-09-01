@@ -1,0 +1,318 @@
+.moviePage {
+  padding: 40px 0;
+  min-height: 100vh;
+  background-color: inherit;
+}
+
+.movieContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.movieCard {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 60px;
+  
+  @media (max-width: 768px) {
+    flex-direction: column;
+  }
+}
+
+.movieInfo {
+  flex: 1;
+}
+
+.metaData {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: start;
+  margin-bottom: 16px;
+}
+
+.metaItem--one {
+  display: flex;
+  gap: 4px;
+  padding: 4px 12px;
+  background-color: #308e21;
+  border-radius: 16px;
+}
+
+.starNumber {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  color: #ffffff;
+}
+
+.metaItem {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.title {
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 56px;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.plot {
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 60px;
+}
+
+.buttons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: start;
+}
+
+.button {
+  padding: 15px 22px;
+  border-radius: 28px;
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  color: #ffffff;
+  background-color: #393b3c;
+  border: none;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #67a5eb;
+  }
+}
+
+.button_img {
+  margin-top: 4px;
+}
+
+.button_version {
+  padding: 10px 22px;
+  border-radius: 28px;
+  background-color: #393b3c;
+  border: none;
+  cursor: pointer;
+  
+  &:hover {
+    background-color: #67a5eb;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  
+  &.favoriteActive {
+    background-color: #FF3347;
+    border-color: #FF3347;
+    
+    .button_img {
+      filter: brightness(0) invert(1);
+    }
+    
+    &:hover {
+      background-color: #E62A3D;
+    }
+  }
+}
+
+.poster {
+  max-width: 680px;
+  max-height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+  
+  @media (max-width: 768px) {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.aboutSection {
+  color: #ffffff;
+  margin-top: 40px;
+}
+
+.sectionTitle {
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 44px;
+  margin: 0 0 30px 0;
+  color: #ffffff;
+  /* Убрана полоска под заголовком */
+}
+
+.infoGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* Уменьшен отступ между строками */
+}
+
+.infoRow {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 16px;
+  align-items: center;
+  padding: 8px 0; /* Убраны отступы и фон */
+  /* Убран фон и скругления */
+}
+
+.infoLabel {
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 18px;
+  color: #67a5eb;
+  text-align: left;
+}
+
+.infoValue {
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  color: #ffffff;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.loading, .error {
+  text-align: center;
+  padding: 100px 20px;
+  font-family: "Exo 2", sans-serif;
+  font-size: 20px;
+  color: #666;
+}
+
+.error {
+  color: #e74c3c;
+}
+
+// Адаптивность
+@media (max-width: 968px) {
+  .title {
+    font-size: 36px;
+    line-height: 44px;
+  }
+  
+  .plot {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .movieContainer {
+    padding: 0 16px;
+  }
+  
+  .metaData {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .button {
+    padding: 12px 20px;
+    font-size: 16px;
+  }
+  
+  .button_version {
+    padding: 8px 16px;
+  }
+  
+  .title {
+    font-size: 32px;
+    line-height: 40px;
+    text-align: center;
+  }
+  
+  .plot {
+    font-size: 18px;
+    line-height: 26px;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .sectionTitle {
+    font-size: 28px;
+    line-height: 36px;
+    text-align: center;
+  }
+  
+  .infoRow {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    text-align: center;
+  }
+  
+  .infoLabel, .infoValue {
+    font-size: 16px;
+    text-align: center;
+  }
+  
+  .infoLabel {
+    font-weight: 700;
+    color: #ffffff;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 28px;
+    line-height: 36px;
+  }
+  
+  .plot {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  
+  .sectionTitle {
+    font-size: 24px;
+    line-height: 32px;
+  }
+  
+  .button {
+    font-size: 14px;
+    padding: 10px 16px;
+  }
+  
+  .button_version {
+    padding: 6px 12px;
+    
+    .button_img {
+      width: 20px;
+      height: 20px;
+    }
+  }
+  
+  .infoLabel, .infoValue {
+    font-size: 14px;
+  }
+}

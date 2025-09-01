@@ -1,0 +1,330 @@
+.accountPage {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: "Exo 2", sans-serif;
+}
+
+.title {
+  font-family: "Exxо 2", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  color: #ffffff;
+  margin-bottom: 2rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #3a3a3a;
+
+  .tab {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: "Exo 2", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    color: #ffffff;
+    opacity: 0.7;
+    transition: all 0.3s ease;
+    padding: 0;
+
+    img {
+      width: 24px;
+      height: 24px;
+      filter: brightness(0) invert(0.7);
+      transition: all 0.3s ease;
+    }
+
+    &.active {
+      opacity: 1;
+      border-bottom: 2px solid #dc5dfc;
+
+      img {
+        filter: brightness(0) invert(1) brightness(1.5);
+        opacity: 1;
+      }
+    }
+
+    &:hover {
+      opacity: 1;
+      img {
+        filter: brightness(0) invert(0.9);
+       
+      }
+    }
+  }
+}
+
+.content {
+  min-height: 300px;
+  color: #ffffff;
+}
+
+.settings {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 1.5rem;
+  max-width: 500px;
+  margin: 0 auto 0 0;
+}
+
+.infoBlock {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  border-radius: 12px;
+  transition: transform 0.2s;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 1;
+  color: #ffffff !important;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.iconWrapper {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #ffffff;
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+  filter: brightness(0) invert(1);
+}
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.label {
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #b3b3b3;
+}
+
+.value {
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 32px;
+  color: #ffffff;
+}
+
+.logoutButton {
+  margin-top: 3rem;
+  padding: 1rem 2rem;
+  background-color: #67a5eb;
+  color: white;
+  border: none;
+  border-radius: 28px;
+  cursor: pointer;
+  font-family: "Exo 2", sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 28px;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+  width: 100%;
+  max-width: 300px;
+
+  &:hover {
+    background-color: #6596f3;
+  }
+}
+
+.favorites {
+  padding: 20px 0;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  font-family: "Exo 2", sans-serif;
+  font-size: 16px;
+}
+
+.error {
+  color: #ff4444;
+}
+
+.emptyState {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+  font-family: "Exo 2", sans-serif;
+
+  img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 20px;
+    opacity: 0.5;
+    filter: brightness(0) invert(0.5);
+  }
+
+  p {
+    font-size: 18px;
+    margin: 0;
+    color: #b3b3b3;
+  }
+}
+
+.favoritesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.favoriteCard {
+  position: relative;
+  background: #2c2c2c;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+
+    .removeButton {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+  }
+}
+
+.removeButton {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.95);
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.3s ease;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+
+  img {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+.favoritePoster {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.favoriteCard:hover .favoritePoster {
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .accountPage {
+    padding: 1rem;
+  }
+
+  .tabs {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .tab {
+    font-size: 18px;
+    justify-content: center;
+  }
+
+  .favoritesGrid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 16px;
+  }
+
+  .favoritePoster {
+    height: 220px;
+  }
+
+  .removeButton {
+    width: 32px;
+    height: 32px;
+    top: 8px;
+    right: 8px;
+
+    img {
+      width: 16px;
+      height: 16px;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .favoritesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .favoritePoster {
+    height: 180px;
+  }
+}

@@ -1,0 +1,390 @@
+// .modalOverlay {
+//   position: fixed;
+//   top: 0;
+//   left: 0;
+//   right: 0;
+//   bottom: 0;
+//   background-color: rgba(0, 0, 0, 0.5);
+//   display: flex;
+//   justify-content: center;
+//   align-items: center;
+//   z-index: 1000;
+// }
+
+// .modalContainer {
+//   position: relative;
+//   background-color: white;
+//   border-radius: 12px;
+//   padding: 64px 40px;
+//   width: 420px;
+//   max-width: 90%; // Добавлено для мобильной адаптации
+//   box-sizing: border-box; // Добавлено
+//   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+// }
+
+// .closeButton {
+//   position: absolute;
+//   top: 0;
+//   right: -64px;
+//   width: 48px;
+//   height: 48px;
+//   border-radius: 50%;
+//   background-color: #ffffff;
+//   border: none;
+//   display: flex;
+//   justify-content: center;
+//   align-items: center;
+//   cursor: pointer;
+//   transition: background-color 0.2s;
+
+//   &:hover {
+//     background-color: #e0e0e0;
+//   }
+// }
+
+// .closeIcon {
+//   font-size: 20px;
+//   line-height: 1;
+// }
+
+// .logoWrapper {
+//   display: flex;
+//   justify-content: center;
+//   margin-bottom: 30px;
+// }
+
+// .logo {
+//   height: 50px;
+//   width: auto;
+// }
+
+// .formContainer {
+//   display: flex;
+//   flex-direction: column;
+// }
+
+// .formTitle {
+//   text-align: center;
+//   margin-bottom: 24px;
+//   font-size: 24px;
+//   font-weight: 600;
+//   color: #333;
+// }
+
+// .form {
+//   display: flex;
+//   flex-direction: column;
+//   gap: 16px;
+// }
+
+// .inputWithIcon {
+//   position: relative;
+//   width: 100%;
+// }
+
+// .inputIcon {
+//   position: absolute;
+//   left: 16px;
+//   top: 50%;
+//   transform: translateY(-50%);
+//   width: 20px;
+//   height: 20px;
+//   pointer-events: none;
+// }
+
+// .inputField {
+//   padding: 12px 16px 12px 48px;
+//   border: 1px solid #ddd;
+//   border-radius: 8px;
+//   font-size: 16px;
+//   width: 100%;
+//   box-sizing: border-box; // Это ключевое изменение
+//   transition: border-color 0.2s;
+
+//   &:focus {
+//     outline: none;
+//     border-color: #0066cc;
+//   }
+// }
+
+// .buttonsWrapper {
+//   display: flex;
+//   flex-direction: column;
+//   gap: 12px;
+//   margin-top: 16px;
+// }
+
+// .primaryButton {
+//   padding: 12px;
+//   background-color: #0066cc;
+//   color: white;
+//   border: none;
+//   border-radius: 28px;
+//   font-size: 16px;
+//   font-weight: 500;
+//   cursor: pointer;
+//   transition: background-color 0.2s;
+//   width: 100%;
+//   box-sizing: border-box;
+
+//   &:hover {
+//     background-color: #0052a3;
+//   }
+
+//   &:disabled {
+//     background-color: #cccccc;
+//     cursor: not-allowed;
+//   }
+// }
+
+// .secondaryButton {
+//   padding: 12px;
+//   background-color: transparent;
+//   color: #000000;
+//   border: none;
+//   font-size: 16px;
+//   font-weight: 500;
+//   cursor: pointer;
+//   transition: all 0.2s;
+//   width: 100%;
+//   box-sizing: border-box;
+// }
+
+// .error {
+//   color: #d32f2f;
+//   background-color: #fde8e8;
+//   padding: 12px;
+//   border-radius: 8px;
+//   margin-bottom: 16px;
+//   text-align: center;
+//   font-size: 14px;
+// }
+
+// .successContainer {
+//   display: flex;
+//   flex-direction: column;
+//   align-items: center;
+//   text-align: center;
+//   padding: 20px 0;
+// }
+
+// .successTitle {
+//   font-size: 24px;
+//   font-weight: 600;
+//   color: #333;
+//   margin-bottom: 16px;
+// }
+
+// .successText {
+//   font-size: 16px;
+//   color: #666;
+//   margin-bottom: 32px;
+//   max-width: 80%;
+//   line-height: 1.5;
+// }
+
+// .closeIcon_svg {
+//   margin-top: 3px;
+// }
+
+// .errorInput {
+//   border: 1px solid red !important;
+// }
+
+// .errorIcon {
+//   filter: invert(16%) sepia(89%) saturate(6055%) hue-rotate(358deg)
+//     brightness(96%) contrast(118%);
+// }
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContainer {
+  position: relative;
+  background-color: white;
+  border-radius: 12px;
+  padding: 64px 40px;
+  width: 420px;
+  max-width: 90%;
+  box-sizing: border-box;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.closeButton {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: transparent;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: #e0e0e0;
+  }
+}
+
+.closeIcon_svg {
+  width: 20px;
+  height: 20px;
+}
+
+.logoWrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.logo {
+  height: 50px;
+  width: auto;
+}
+
+.formContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.formTitle {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.inputWithIcon {
+  position: relative;
+  width: 100%;
+
+  &.errorInput {
+    .inputField {
+      border-color: #ff4d4f !important;
+      background-color: rgba(255, 77, 79, 0.05);
+    }
+  }
+}
+
+.inputIcon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+}
+
+.inputField {
+  padding: 12px 16px 12px 48px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+
+  &:focus {
+    outline: none;
+    border-color: #0066cc;
+  }
+}
+
+.buttonsWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.primaryButton {
+  padding: 12px;
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  border-radius: 28px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+
+  &:hover {
+    background-color: #0052a3;
+  }
+
+  &:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+  }
+}
+
+.secondaryButton {
+  padding: 12px;
+  background-color: transparent;
+  color: #000000;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.error {
+  color: #ff4d4f;
+  background-color: rgba(255, 77, 79, 0.1);
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  text-align: center;
+  font-size: 14px;
+  border: 1px solid rgba(255, 77, 79, 0.3);
+}
+
+.successContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.successTitle {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.successText {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 32px;
+  max-width: 80%;
+  line-height: 1.5;
+}
